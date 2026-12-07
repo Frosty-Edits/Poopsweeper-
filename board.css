@@ -230,5 +230,3 @@
     color: white;
     text-shadow: #533c0e 1px 1px 1px;
 }
-/* Initial build: keep the detailed results panel for a later iteration. */
-#results-container { display: none !important; }
