@@ -298,3 +298,9 @@ body, html {
 .backBtn span{
     text-align: center;
 }
+
+/* Accessibility: keep keyboard focus visible and respect reduced-motion settings. */
+:focus-visible { outline: 3px solid #fff2a8; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

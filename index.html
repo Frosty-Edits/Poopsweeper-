@@ -17,7 +17,7 @@
             <h2><span style="--i:1">Oh,</span> <span style="--i:2">no!</span></h2>
             <h1><span style="--i:7">Csoki</span> <span style="--i:8">has</span> <span style="--i:9">pooped</span> <span style="--i:10">all</span> <span style="--i:11">over</span> <span style="--i:12">the</span> <span style="--i:13">yard!</span></h1>
         </div>
-        <button id="btn"><span class="material-symbols-outlined" onclick="forwardMenu()">arrow_forward</span></button>
+        <button id="btn" type="button" aria-label="Continue to difficulty selection"><span class="material-symbols-outlined" onclick="forwardMenu()">arrow_forward</span></button>
         <div class="csoki-container" id="csoki-container">
             <img src="img/csoki1.png" alt="#" class="csoki" style="user-select: none" draggable="false">
         </div>
@@ -28,15 +28,15 @@
             <div class="container-bg">
                 <h1>Choose a difficulty</h1>
 
-                <button onclick="setDiff(1); forwardMenu()" id="eBtn" style="background: rgba(122, 255, 120, 0.316)" class="e">Easy</button>
-                <button onclick="setDiff(2); forwardMenu()" id="mBtn" style="background: rgba(255, 181, 120, 0.316)" class="m">Medium</button>
-                <button onclick="setDiff(3); forwardMenu()" id="hBtn" style="background: rgba(255, 120, 120, 0.316)" class="h">Hard</button>
+                <button type="button" aria-label="Start easy game" onclick="setDiff(1); forwardMenu()" id="eBtn" style="background: rgba(122, 255, 120, 0.316)" class="e">Easy</button>
+                <button type="button" aria-label="Start medium game" onclick="setDiff(2); forwardMenu()" id="mBtn" style="background: rgba(255, 181, 120, 0.316)" class="m">Medium</button>
+                <button type="button" aria-label="Start hard game" onclick="setDiff(3); forwardMenu()" id="hBtn" style="background: rgba(255, 120, 120, 0.316)" class="h">Hard</button>
             </div>
         </div>
     </section>
 
     <section id="game">
-        <button class="backBtn" onclick="backMenu()" style="cursor: pointer"><span class="material-symbols-outlined" style="cursor: pointer">arrow_back_ios</span></button>
+        <button type="button" class="backBtn" aria-label="Back to difficulty selection" onclick="backMenu()" style="cursor: pointer"><span class="material-symbols-outlined" style="cursor: pointer">arrow_back_ios</span></button>
 
         <div class="game-window">
             <div class="board-header-container">
@@ -52,7 +52,7 @@
                     </div>
                 </div>
             </div>
-            <div class="board" id="board"></div>
+            <div class="board" id="board" role="grid" aria-label="Minesweeper game board"></div>
             <div id="results-container">
                 <div class="results">
                     <p>Time: <span id="result-time" style="font-weight: bold;"></span>&nbsp; sec</p>
